@@ -30,3 +30,6 @@ sl.*.dll
 *.user
 Thumbs.db
 .DS_Store
+
+# Social media drafts (not part of the plugin)
+social/
