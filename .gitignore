@@ -1,0 +1,32 @@
+# Unreal build output (built plugin DLLs are published as GitHub Release assets, not committed)
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.pdb
+*.dll
+*.exe
+*.lib
+*.modules
+
+# Release packages built locally
+dist/
+*.zip
+
+# Never commit third-party plugins or NVIDIA SDK files (see NOTICE.md)
+Plugins/*
+!Plugins/DLSSToggle/
+nvngx*.dll
+sl.*.dll
+**/ThirdParty/NGX/
+**/ThirdParty/Streamline/
+
+# Editor / OS clutter
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.user
+Thumbs.db
+.DS_Store

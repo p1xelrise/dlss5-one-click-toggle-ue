@@ -1,0 +1,26 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "DLSS 5 One-Click Toggle",
+	"Description": "Unofficial community plugin. Toolbar button, hotkey, console commands and Blueprint nodes to switch DLSS 5 (DLSS5ForUE5) or NVIDIA DLSS on and off. Not affiliated with or endorsed by NVIDIA or Epic Games. Requires the NVIDIA DLSS plugin and DLSS5ForUE5, downloaded separately.",
+	"Category": "Rendering",
+	"CreatedBy": "Giorgos Elef.",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "DLSSToggle",
+			"Type": "Runtime",
+			"LoadingPhase": "PostEngineInit",
+			"PlatformAllowList": [ "Win64" ]
+		},
+		{
+			"Name": "DLSSToggleEditor",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit",
+			"PlatformAllowList": [ "Win64" ]
+		}
+	]
+}
