@@ -3,6 +3,10 @@
 Turn **DLSS 5** ([DLSS5ForUE5](https://github.com/praveenkumarappu/DLSS5ForUE5) neural rendering) on and off in
 Unreal Engine with **one click**, using a toolbar button, a hotkey, a console command, or a Blueprint node.
 
+**This is an add-on.** The DLSS 5 effect itself comes from **[DLSS5ForUE5](https://github.com/praveenkumarappu/DLSS5ForUE5)**
+by **[Praveen Kumar](https://github.com/praveenkumarappu)**. This plugin adds a faster way to switch it while you
+work. See [How it relates to DLSS5ForUE5](#how-it-relates-to-dlss5forue5).
+
 > **Unofficial community project.** This project is not affiliated with, endorsed by, or supported by NVIDIA,
 > Epic Games, or the author of DLSS5ForUE5. NVIDIA and DLSS are trademarks of NVIDIA Corporation. See
 > [NOTICE.md](NOTICE.md).
@@ -40,6 +44,32 @@ does: [guide § 7.4](docs/GUIDE-UE5.8.md#74-adjust-the-look-the-dlss-5-for-ue5-p
 - **Fallback**: if DLSS5ForUE5 isn't installed but NVIDIA DLSS is, the toggle switches regular DLSS instead
 - **Configurable**: choose which console variables it switches in Project Settings
 
+## How it relates to DLSS5ForUE5
+
+They work together. **DLSS5ForUE5 is the effect, and this plugin is a switch for it.**
+
+- **[DLSS5ForUE5](https://github.com/praveenkumarappu/DLSS5ForUE5)** does the real work. It connects Unreal's renderer
+  to NVIDIA's neural rendering, feeds it color, depth and motion every frame, and provides the settings panel
+  (Tools → DLSS 5 for UE5), the `r.DLSS5.*` settings, diagnostics and Safe Mode.
+- **This toggle** only switches `r.DLSS5.Enable` between 1 and 0. It contains no rendering code, and without
+  DLSS5ForUE5 installed it has nothing to switch, except plain NVIDIA DLSS (see the fallback row below).
+
+DLSS5ForUE5 can already turn itself on and off. This add-on makes it quicker:
+
+| Way to switch DLSS 5 | DLSS5ForUE5 alone | With this toggle |
+|---|:---:|:---:|
+| "Enable Neural Rendering" checkbox in its panel | ✅ | ✅ (same setting) |
+| Console: `r.DLSS5.Enable 1` / `0` | ✅ | ✅ |
+| Blueprint (`Set Neural Rendering Enabled`) | ✅ | ✅ plus `Toggle DLSS`, `Is DLSS Enabled` |
+| **Toolbar button**, always visible next to Play | ❌ | ✅ |
+| **Hotkey** `Ctrl+Alt+D` | ❌ | ✅ |
+| ON/OFF notification when it switches | ❌ | ✅ |
+| Falls back to regular NVIDIA DLSS if DLSS5ForUE5 isn't installed | ❌ | ✅ |
+| Remembers on/off between editor sessions (optional) | ❌ | ✅ |
+
+In short: it's a convenience add-on, not a different DLSS 5. It saves you opening the panel or typing a command every
+time you want to compare before and after.
+
 ## What you need
 
 This repository contains **only the toggle**. You download DLSS itself from its official sources. NVIDIA's license
@@ -75,6 +105,16 @@ The release zip is prebuilt for UE 5.8. To use it with another engine version, o
 
 Issues and pull requests are welcome. **Never attach or commit NVIDIA files or DLSS5ForUE5 release files.** See
 [NOTICE.md](NOTICE.md).
+
+## Credits
+
+- **[Praveen Kumar](https://github.com/praveenkumarappu)** created **[DLSS5ForUE5](https://github.com/praveenkumarappu/DLSS5ForUE5)**,
+  the plugin that brings DLSS 5 neural rendering to Unreal Engine. Everything you see on screen is his work. If it
+  helps you, give his repository a ⭐.
+- **NVIDIA** makes the official DLSS plugin for Unreal Engine that DLSS5ForUE5 builds on.
+- **DLSS 5 One-Click Toggle** (this add-on) is by [p1xelrise](https://github.com/p1xelrise).
+
+None of these projects is affiliated with or endorsed by the others, NVIDIA or Epic Games. See [NOTICE.md](NOTICE.md).
 
 ## License
 
