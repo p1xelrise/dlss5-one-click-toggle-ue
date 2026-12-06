@@ -49,4 +49,4 @@ if ($Build) {
     if ($LASTEXITCODE -ne 0) { throw "Build failed ($LASTEXITCODE)" }
 }
 
-Write-Host "Done. Open the project: the 'DLSS 5: ON/OFF' button is on the level editor toolbar (Ctrl+Alt+D)."
+Write-Host "Done. Open the project: the 'DLSS 5: ON/OFF' button is on the level editor toolbar (Ctrl+Shift+F8)."

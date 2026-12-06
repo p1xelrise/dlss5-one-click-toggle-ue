@@ -29,7 +29,7 @@ To adjust **how** DLSS 5 looks, open **Tools → DLSS 5 for UE5**. It's DLSS5For
 Intensity, Local Tone, number of passes, scene guides and live diagnostics. Use the toggle to compare before and
 after while you tweak.
 
-<img src="docs/images/settings-workflow-card.png" alt="Shape the look, compare in one click: open Tools → DLSS 5 for UE5, tweak Style, Intensity and Local Tone, press Ctrl+Alt+D to flip before/after, save in DefaultEngine.ini" width="560">
+<img src="docs/images/settings-workflow-card.png" alt="Shape the look, compare in one click: open Tools → DLSS 5 for UE5, tweak Style, Intensity and Local Tone, press Ctrl+Shift+F8 to flip before/after, save in DefaultEngine.ini" width="560">
 
 *Panel from [DLSS5ForUE5](https://github.com/praveenkumarappu/DLSS5ForUE5) v0.6.1 by Praveen Kumar. What every setting
 does: [guide § 7.4](docs/GUIDE-UE5.8.md#74-adjust-the-look-the-dlss-5-for-ue5-panel).*
@@ -38,8 +38,9 @@ does: [guide § 7.4](docs/GUIDE-UE5.8.md#74-adjust-the-look-the-dlss-5-for-ue5-p
 
 - **Toolbar button** next to Play in the level editor: an eye icon, crossed out when DLSS 5 is off. It shows the text
   `DLSS 5: ON/OFF` when toolbar labels are visible. Each switch shows an on-screen notification
-- **Hotkey** `Ctrl+Alt+D`, which you can rebind
-- **Console commands**: `DLSSToggle.Toggle`, `DLSSToggle.On`, `DLSSToggle.Off`, `DLSSToggle.Status`. These work in the editor, in Play mode, and in packaged builds
+- **Hotkey** `Ctrl+Shift+F8`, which you can rebind
+- **Console commands**: `DLSSToggle.Toggle`, `DLSSToggle.On`, `DLSSToggle.Off`, `DLSSToggle.Status`. These work in the editor and in Play mode. They also compile into packaged builds (not yet tested
+  there), but DLSS5ForUE5 itself doesn't support packaged games yet
 - **Blueprint nodes**: `Toggle DLSS`, `Set DLSS Enabled`, `Is DLSS Enabled`, `Is DLSS Available`
 - **Fallback**: if DLSS5ForUE5 isn't installed but NVIDIA DLSS is, the toggle switches regular DLSS instead
 - **Configurable**: choose which console variables it switches in Project Settings
@@ -62,7 +63,7 @@ DLSS5ForUE5 can already turn itself on and off. This add-on makes it quicker:
 | Console: `r.DLSS5.Enable 1` / `0` | ✅ | ✅ |
 | Blueprint (`Set Neural Rendering Enabled`) | ✅ | ✅ plus `Toggle DLSS`, `Is DLSS Enabled` |
 | **Toolbar button**, always visible next to Play | ❌ | ✅ |
-| **Hotkey** `Ctrl+Alt+D` | ❌ | ✅ |
+| **Hotkey** `Ctrl+Shift+F8` | ❌ | ✅ |
 | ON/OFF notification when it switches | ❌ | ✅ |
 | Falls back to regular NVIDIA DLSS if DLSS5ForUE5 isn't installed | ❌ | ✅ |
 | Remembers on/off between editor sessions (optional) | ❌ | ✅ |
@@ -92,7 +93,7 @@ doesn't allow anyone to redistribute it (see [NOTICE.md](NOTICE.md)).
    ```powershell
    powershell -ExecutionPolicy Bypass -File .\Install-DLSSToggle.ps1 -Project "D:\Path\YourGame\YourGame.uproject"
    ```
-5. Open the project and click the **eye button** next to Play on the toolbar, or press `Ctrl+Alt+D`.
+5. Open the project and click the **eye button** next to Play on the toolbar, or press `Ctrl+Shift+F8`.
 
 👉 **Full step-by-step instructions, checks and troubleshooting: [docs/GUIDE-UE5.8.md](docs/GUIDE-UE5.8.md)**
 

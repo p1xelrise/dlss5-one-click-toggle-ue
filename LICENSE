@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----------------------------------------------------------------------------
-This license covers only the code and documentation in this repository.
-It does not cover, and grants no rights to, NVIDIA DLSS, NVIDIA NGX,
-NVIDIA Streamline, DLSS5ForUE5, Unreal Engine, or any other third-party
-software. Those are licensed separately by their owners. See NOTICE.md.

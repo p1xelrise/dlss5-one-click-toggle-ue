@@ -27,6 +27,10 @@ The documentation includes a screenshot of the *DLSS 5 for UE5* settings panel. 
 [DLSS5ForUE5](https://github.com/praveenkumarappu/DLSS5ForUE5) by Praveen Kumar (MIT). It is shown only to explain how to
 use it, with credit. No code from DLSS5ForUE5 is included.
 
+The MIT License in `LICENSE` covers only the code and documentation in this repository. It does not cover, and grants
+no rights to, NVIDIA DLSS, NVIDIA NGX, NVIDIA Streamline, DLSS5ForUE5, Unreal Engine, or any other third-party
+software. Those are licensed separately by their owners.
+
 ## What this repository does NOT contain (download it yourself)
 
 | Software | Owner / license | Where to get it |

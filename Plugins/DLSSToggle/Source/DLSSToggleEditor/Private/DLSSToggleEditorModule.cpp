@@ -27,8 +27,11 @@ public:
 	virtual void RegisterCommands() override
 	{
 		// Rebind in Editor Preferences > Keyboard Shortcuts > DLSS 5 Toggle.
+		// Ctrl+Shift+F8 is unused by UE 5.8 and its plugins. Avoid Ctrl+Alt+<key> (taken by the level editor's
+		// "Select Immediate Children" for D, and read as AltGr on many non-US layouts) and Alt+Shift (Windows'
+		// input-language switch).
 		UI_COMMAND(Toggle, "Toggle DLSS 5", "Turn DLSS 5 on or off", EUserInterfaceActionType::ToggleButton,
-			FInputChord(EModifierKey::Control | EModifierKey::Alt, EKeys::D));
+			FInputChord(EModifierKey::Control | EModifierKey::Shift, EKeys::F8));
 	}
 
 	TSharedPtr<FUICommandInfo> Toggle;

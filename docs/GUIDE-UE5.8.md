@@ -43,7 +43,8 @@ You need **all three**. Without NVIDIA's plugin, DLSS5ForUE5 loads but can't ren
 ## 2. Check your PC
 
 - Windows 10 or 11, 64-bit
-- An **NVIDIA GeForce RTX** GPU (RTX 20 series or newer; recent RTX cards recommended)
+- A recent **NVIDIA GeForce RTX** GPU. DLSS5ForUE5 doesn't publish a minimum. Its known test reports are on RTX 50
+  series cards, so older RTX cards may or may not work
 - An up-to-date **NVIDIA driver** (GeForce Game Ready or Studio)
 - **Unreal Engine 5.8**, installed from the Epic Games Launcher
 - Your project must use **DirectX 12**. Check Project Settings → Platforms → Windows → Default RHI = **DirectX 12**.
@@ -178,7 +179,7 @@ Toggle* should all be ticked.
 | How | Where |
 |---|---|
 | **Click** the eye button | Level editor main toolbar, right of the Play controls |
-| **Press** `Ctrl+Alt+D` | Anywhere in the level editor |
+| **Press** `Ctrl+Shift+F8` | Anywhere in the level editor |
 | **Type** `DLSSToggle.Toggle` | Console (press `` ` ``). Works in Play mode too |
 | **Blueprint** `Toggle DLSS` / `Set DLSS Enabled` | For an in-game settings menu |
 
@@ -221,7 +222,7 @@ it next to your viewport and watch the image change as you tweak.
 
 The descriptions below are short, plain-language summaries. For exact behaviour, see DLSS5ForUE5's own documentation.
 
-Changes apply live in the viewport. A good habit is to tweak with DLSS 5 on, then press `Ctrl+Alt+D` a few times to
+Changes apply live in the viewport. A good habit is to tweak with DLSS 5 on, then press `Ctrl+Shift+F8` a few times to
 compare against the original image.
 
 | Section | Setting | What it does |
@@ -282,6 +283,7 @@ To change the hotkey: **Edit → Editor Preferences → Keyboard Shortcuts**, se
 | Symptom | Cause | Fix |
 |---|---|---|
 | Eye button is **greyed out** (label `DLSS 5: N/A`) | DLSS5ForUE5 not loaded | Check `YourGame/Plugins/DLSS5ForUE5` exists and is enabled in Edit → Plugins, then restart the editor |
+| Shortcut does nothing | Another editor command or plugin uses the same keys, or your keyboard layout changes them | **Edit → Editor Preferences → Keyboard Shortcuts**, search "DLSS", and set a different shortcut. Avoid `Ctrl+Alt+…` on layouts with AltGr, and `Alt+Shift` (Windows' language switch) |
 | No button at all | Toggle plugin not loaded | Check `YourGame/Plugins/DLSSToggle` exists and is enabled, then restart |
 | "Modules are missing or built with a different engine version" | Plugin built for another UE version | Use the files made for **5.8**. For the toggle you can also click *Yes* to rebuild (needs Visual Studio, see §9) |
 | `DLSS5.Status` shows `NVIDIA DLSS plugin found/enabled: NO` | NVIDIA plugin missing or disabled | Install `DLSS` **and** `StreamlineNGXCommon` (§4), then restart |
