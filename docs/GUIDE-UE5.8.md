@@ -209,11 +209,60 @@ The button only says the setting is on. To confirm DLSS 5 is actually processing
 
    ✅ **successful** keeps going up and **failed** stays at 0, so DLSS 5 is working.
 
-### 7.4 Adjust the look
+### 7.4 Adjust the look: the DLSS 5 for UE5 panel
 
-DLSS 5's own settings (Intensity, Style, Local Tone, number of passes, and so on) belong to DLSS5ForUE5:
-**Tools → DLSS 5 for UE5**. See its documentation for what each one does. The toggle only switches the effect on
-and off and leaves those settings alone.
+This is where you tweak how DLSS 5 looks. The panel is part of **DLSS5ForUE5**, not this toggle, and is shown here with
+credit to its author, Praveen Kumar. Its options can change between DLSS5ForUE5 versions. The screenshot is from v0.6.1.
+
+**Open it:** **Tools → DLSS 5 for UE5**, or type `DLSS5.Open` in the console. It's a normal editor tab, so you can dock
+it next to your viewport and watch the image change as you tweak.
+
+<img src="images/dlss5-settings-panel.png" alt="DLSS 5 for UE5 settings panel (DLSS5ForUE5 v0.6.1)" width="420">
+
+The descriptions below are short, plain-language summaries. For exact behaviour, see DLSS5ForUE5's own documentation.
+
+Changes apply live in the viewport. A good habit is to tweak with DLSS 5 on, then press `Ctrl+Alt+D` a few times to
+compare against the original image.
+
+| Section | Setting | What it does |
+|---|---|---|
+| **General** | Enable Neural Rendering | The master switch, `r.DLSS5.Enable`. It's the same switch as the toggle button, so either one works |
+| | Style | The overall look, for example *Natural* (subtle) or *Cinematic* (stronger, more graded) |
+| | NR Preset | A hint passed to the neural rendering model. DLSS5ForUE5's docs say the visible difference between presets may be small |
+| **DLSS 5 Pass Count** | Passes | How many times the effect runs per frame (1–4). More passes give a stronger effect but cost much more GPU time |
+| **Neural Controls** | Intensity | How strong the effect is overall. 1.0 is the default |
+| | Local Tone | Local contrast and tonal shaping |
+| | Local Structure | How much fine detail and texture is enhanced |
+| | Skin Structure | Detail on skin and faces |
+| | Automatic Mask | Lets the effect decide where to apply itself |
+| | UI Correction | Keeps on-screen UI from being processed |
+| **Scene Guides** | Enable 3D Scene Guides / Feed Scene Guides Into NR | Gives the effect extra scene information (experimental) |
+| | Use DLSS Input Depth | Uses the scene's depth so the effect understands distance |
+| | Use DLSS-Compatible Motion Vectors | Uses motion data to keep the effect stable while the camera moves |
+| | Automatic History Reset | Resets the effect's frame history on camera cuts and big changes |
+| **Advanced** | Depth Is Reversed-Z, Motion Scale X/Y, Exposure Reset Ratio, Verbose Diagnostics | Technical options. Leave them at their defaults unless DLSS5ForUE5's docs tell you to change them |
+| **Live Diagnostics** | (read-only) | The same information as `DLSS5.Status`. Watch the *successful* count go up |
+| **Safe Mode** button | | Switches neural rendering off for this session without changing any saved settings. Use it if something goes wrong |
+
+**Each setting is also a console variable**, for example `r.DLSS5.Intensity` or `r.DLSS5.PassCount`. That means you
+can:
+- type them in the console to try values quickly,
+- keep your favourite look across restarts by adding them under `[ConsoleVariables]` in
+  `YourGame/Config/DefaultEngine.ini`, for example:
+
+  ```ini
+  [ConsoleVariables]
+  r.DLSS5.Style=0
+  r.DLSS5.Intensity=1.0
+  r.DLSS5.PassCount=1
+  ```
+
+  Leave `r.DLSS5.Enable` out of that file and use the toggle for on and off.
+
+The full list of console variables is in DLSS5ForUE5's
+[COMMANDS.md](https://github.com/praveenkumarappu/DLSS5ForUE5/blob/main/docs/COMMANDS.md).
+
+The toggle never changes any of these settings. It only switches the effect on and off.
 
 ### 7.5 Toggle options
 

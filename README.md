@@ -19,6 +19,17 @@ Hover over the button to see what it controls:
 
 ![Tooltip of the toggle button](docs/images/toolbar-tooltip.jpg)
 
+### Tweaking the look
+
+To adjust **how** DLSS 5 looks, open **Tools → DLSS 5 for UE5**. It's DLSS5ForUE5's own settings panel, with Style,
+Intensity, Local Tone, number of passes, scene guides and live diagnostics. Use the toggle to compare before and
+after while you tweak.
+
+<img src="docs/images/dlss5-settings-panel.png" alt="DLSS 5 for UE5 settings panel (part of DLSS5ForUE5)" width="360">
+
+*Panel from [DLSS5ForUE5](https://github.com/praveenkumarappu/DLSS5ForUE5) v0.6.1 by Praveen Kumar. What every setting
+does: [guide § 7.4](docs/GUIDE-UE5.8.md#74-adjust-the-look-the-dlss-5-for-ue5-panel).*
+
 ## Features
 
 - **Toolbar button** next to Play in the level editor: an eye icon, crossed out when DLSS 5 is off. It shows the text

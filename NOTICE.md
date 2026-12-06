@@ -23,6 +23,10 @@ Only original code and documentation, released under the MIT License (see `LICEN
   `r.NGX.DLSS.Enable`). It contains **no** NVIDIA code, headers, libraries, or binaries, and does not link to them.
 - `Install-DLSSToggle.ps1` and the documentation.
 
+The documentation includes a screenshot of the *DLSS 5 for UE5* settings panel. That panel belongs to
+[DLSS5ForUE5](https://github.com/praveenkumarappu/DLSS5ForUE5) by Praveen Kumar (MIT). It is shown only to explain how to
+use it, with credit. No code from DLSS5ForUE5 is included.
+
 ## What this repository does NOT contain (download it yourself)
 
 | Software | Owner / license | Where to get it |
