@@ -177,12 +177,21 @@ Toggle* should all be ticked.
 
 | How | Where |
 |---|---|
-| **Click** `DLSS 5: OFF` | Level editor main toolbar, next to the Play controls |
+| **Click** the eye button | Level editor main toolbar, right of the Play controls |
 | **Press** `Ctrl+Alt+D` | Anywhere in the level editor |
 | **Type** `DLSSToggle.Toggle` | Console (press `` ` ``). Works in Play mode too |
 | **Blueprint** `Toggle DLSS` / `Set DLSS Enabled` | For an in-game settings menu |
 
-The button changes to **`DLSS 5: ON`**, and a notification appears in the bottom-right corner.
+The eye button turns **blue** when DLSS 5 is on and shows a **crossed-out eye** when it's off. A notification appears
+in the bottom-right corner each time. With toolbar labels visible, the button also reads `DLSS 5: ON` / `OFF`.
+
+| ON | OFF |
+|---|---|
+| ![on](images/toolbar-on.jpg) | ![off](images/toolbar-off.jpg) |
+
+Hover over it to see what it controls and its shortcut:
+
+![tooltip](images/toolbar-tooltip.jpg)
 
 ### 7.3 Check that it really renders
 
@@ -223,7 +232,7 @@ To change the hotkey: **Edit → Editor Preferences → Keyboard Shortcuts**, se
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| Button shows **`DLSS 5: N/A`** (greyed out) | DLSS5ForUE5 not loaded | Check `YourGame/Plugins/DLSS5ForUE5` exists and is enabled in Edit → Plugins, then restart the editor |
+| Eye button is **greyed out** (label `DLSS 5: N/A`) | DLSS5ForUE5 not loaded | Check `YourGame/Plugins/DLSS5ForUE5` exists and is enabled in Edit → Plugins, then restart the editor |
 | No button at all | Toggle plugin not loaded | Check `YourGame/Plugins/DLSSToggle` exists and is enabled, then restart |
 | "Modules are missing or built with a different engine version" | Plugin built for another UE version | Use the files made for **5.8**. For the toggle you can also click *Yes* to rebuild (needs Visual Studio, see §9) |
 | `DLSS5.Status` shows `NVIDIA DLSS plugin found/enabled: NO` | NVIDIA plugin missing or disabled | Install `DLSS` **and** `StreamlineNGXCommon` (§4), then restart |

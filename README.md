@@ -9,9 +9,20 @@ Unreal Engine with **one click**, using a toolbar button, a hotkey, a console co
 
 ![status](https://img.shields.io/badge/Unreal%20Engine-5.8-blue) ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20DX12-lightgrey) ![license](https://img.shields.io/badge/license-MIT-green)
 
+## Screenshots
+
+| DLSS 5 **ON** | DLSS 5 **OFF** |
+|---|---|
+| ![Toolbar button, DLSS 5 on](docs/images/toolbar-on.jpg) | ![Toolbar button, DLSS 5 off](docs/images/toolbar-off.jpg) |
+
+Hover over the button to see what it controls:
+
+![Tooltip of the toggle button](docs/images/toolbar-tooltip.jpg)
+
 ## Features
 
-- **Toolbar button** `DLSS 5: ON / OFF` in the level editor, with an on-screen notification each time it switches
+- **Toolbar button** next to Play in the level editor: an eye icon, crossed out when DLSS 5 is off. It shows the text
+  `DLSS 5: ON/OFF` when toolbar labels are visible. Each switch shows an on-screen notification
 - **Hotkey** `Ctrl+Alt+D`, which you can rebind
 - **Console commands**: `DLSSToggle.Toggle`, `DLSSToggle.On`, `DLSSToggle.Off`, `DLSSToggle.Status`. These work in the editor, in Play mode, and in packaged builds
 - **Blueprint nodes**: `Toggle DLSS`, `Set DLSS Enabled`, `Is DLSS Enabled`, `Is DLSS Available`
@@ -40,7 +51,7 @@ doesn't allow anyone to redistribute it (see [NOTICE.md](NOTICE.md)).
    ```powershell
    powershell -ExecutionPolicy Bypass -File .\Install-DLSSToggle.ps1 -Project "D:\Path\YourGame\YourGame.uproject"
    ```
-5. Open the project and click **`DLSS 5: OFF`** on the toolbar.
+5. Open the project and click the **eye button** next to Play on the toolbar, or press `Ctrl+Alt+D`.
 
 👉 **Full step-by-step instructions, checks and troubleshooting: [docs/GUIDE-UE5.8.md](docs/GUIDE-UE5.8.md)**
 
