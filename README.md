@@ -25,7 +25,7 @@ To adjust **how** DLSS 5 looks, open **Tools → DLSS 5 for UE5**. It's DLSS5For
 Intensity, Local Tone, number of passes, scene guides and live diagnostics. Use the toggle to compare before and
 after while you tweak.
 
-<img src="docs/images/dlss5-settings-panel.png" alt="DLSS 5 for UE5 settings panel (part of DLSS5ForUE5)" width="360">
+<img src="docs/images/settings-workflow-card.png" alt="Shape the look, compare in one click: open Tools → DLSS 5 for UE5, tweak Style, Intensity and Local Tone, press Ctrl+Alt+D to flip before/after, save in DefaultEngine.ini" width="560">
 
 *Panel from [DLSS5ForUE5](https://github.com/praveenkumarappu/DLSS5ForUE5) v0.6.1 by Praveen Kumar. What every setting
 does: [guide § 7.4](docs/GUIDE-UE5.8.md#74-adjust-the-look-the-dlss-5-for-ue5-panel).*
